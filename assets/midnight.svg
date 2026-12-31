@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="222" viewBox="0 15 1200 222" role="img" aria-labelledby="n-title">
+ <title id="n-title">Mark Ulanovskyi · darkwriterr · Kharkiv to Enschede</title>
+ <defs>
+  <linearGradient id="n-sky" x2="0" y2="1">
+   <stop stop-color="#0d1033"/><stop offset=".31" stop-color="#29236c"/><stop offset=".57" stop-color="#7451be"/><stop offset=".745" stop-color="#ed94c1"/><stop offset=".75" stop-color="#694fc2"/><stop offset="1" stop-color="#151945"/>
+  </linearGradient>
+  <linearGradient id="n-shade"><stop stop-color="#0b0e24"/><stop offset=".3" stop-color="#101332" stop-opacity=".96"/><stop offset=".55" stop-color="#141644" stop-opacity=".7"/><stop offset=".82" stop-color="#20104b" stop-opacity="0"/></linearGradient>
+  <radialGradient id="n-halo"><stop stop-color="#83f7e9" stop-opacity=".7"/><stop offset="1" stop-color="#7e9fff" stop-opacity="0"/></radialGradient>
+  <path id="n-star" d="M0 -3h1v2h2v1H1v2H0V0h-2v-1h2Z"/>
+  <path id="n-sail" d="M0 0V-21H1V-19H4V-5H1V0Z"/>
+  <g id="n-roof">
+   <path fill="#191c4a" d="M0 0v-7h1v-1h1v-1h1v-1h1v-1h2v1h1v1h1v1h1v1h1v7Z"/>
+   <path fill="#ffdaaa" d="M2-6h1v2H2zM5-6h1v2H5zM7-3h1v2H7zM2-3h1v2H2z"/>
+  </g>
+  <g id="n-tree">
+   <path d="M0 0v-4h-5v-2h1v-1h1v-2h-1v-1h1v-2h1v-2h-1v-1h1v-2h1v-3h1v-3h1v3h1v3h1v2h1v1H3v2h1v2h1v1H4v2h1v1h1v2H1v4z"/>
+  </g>
+ </defs>
+ <g transform="scale(3)" shape-rendering="crispEdges">
+  <path fill="url(#n-sky)" d="M0 0h400v84H0z"/>
+  <circle cx="305" cy="27" r="37" fill="url(#n-halo)"/>
+  <path fill="#ebe4ff" d="M126 12h1v1h-1zM181 8h1v1h-1zM199 25h1v1h-1zM229 8h1v1h-1zM252 26h1v1h-1zM265 12h1v1h-1zM279 21h1v1h-1zM310 9h1v1h-1zM329 30h1v1h-1zM343 10h1v1h-1zM366 32h1v1h-1zM379 8h1v1h-1zM390 25h1v1h-1zM288 8h1v1h-1zM218 17h1v1h-1zM186 39h1v1h-1zM361 10h1v1h-1z"/>
+  <g fill="#b9acff"><use xlink:href="#n-star" x="250" y="13"/><use xlink:href="#n-star" x="325" y="16"/><use xlink:href="#n-star" x="383" y="19"/><use xlink:href="#n-star" x="204" y="11"/></g>
+  <g fill="#92ffd4"><use xlink:href="#n-star" x="269" y="33"/><use xlink:href="#n-star" x="371" y="16"/></g>
+  <path fill="#83e9e9" d="M226 31h4v-1h3v-1h3v-1h3v-1h3v1h-3v1h-3v1h-3v1h-3v1h-4z"/>
+  <path fill="#eaffdf" d="M301 15h8v1h3v2h2v2h2v3h1v8h-1v3h-2v2h-2v2h-3v1h-8v-1h-3v-2h-2v-2h-2v-3h-1v-8h1v-3h2v-2h2v-2h3Z"/>
+  <path fill="#aff7d8" d="M294 27h1v3h2v2h2v2h4v1h10v1h-1v2h-3v1h-8v-1h-3v-2h-2v-2h-2v-3h-1v-4zM309 20h3v2h-3zM305 22h2v2h-2z"/>
+  <path fill="#a17bd7" opacity=".8" d="M204 44h19v-2h5v-1h13v1h4v1h10v1h-6v1h-45zM254 39h9v-1h5v-2h7v1h5v2h10v1h-36zM317 36h5v-1h4v-1h12v1h4v1h8v1h-33zM366 42h7v-2h5v-2h7v1h8v3h7v1h-34z"/>
+  <path fill="#ffa7ce" opacity=".7" d="M270 46h13v-1h6v-1h11v1h7v1h12v1h-49zM216 50h41v1h-41zM304 50h25v1h-25zM355 48h32v1h-32zM273 48h16v1h-16z"/>
+  <path fill="#514597" d="M0 60H189v-9h19v-2h6v-1h6v1h6v2h5v1h20v-1h12v-2h7v1h11v3h13v2h10v1h12v-2h7v-1h8v-2h8v-2h10v3h11v1h21v-2h19v13H0Z"/>
+  <path fill="#30316f" d="M140 64V53h30v-6h23v2h7v2h13v2h8v3h9v-2h9v-2h3v-2h5v2h7v3h5v-2h7v3h9v2h23v2h15v-1h11v-3h10v-1h8v1h28v-4h10v-2h11v-3h9v17z"/>
+  <g aria-label="Kharkiv skyline">
+   <path fill="#27265b" d="M227 61V49h6v-5h8v17zm16 0V41h4v-3h5v23zm15 0V35h7v3h3v23zm12 0V42h7v6h6v13z"/>
+   <path fill="#23204f" d="M261 35V25h1v10zM240 46h5v3h-5zM250 41h10v3h-10zM251 49h10v3h-10zM266 45h6v3h-6zM266 52h6v3h-6z"/>
+   <path fill="#565092" d="M233 45h5v14h-5zm10-3h3v17h-3zm4-3h2v20h-2zm11-3h3v23h-3zm12 7h3v16h-3z"/>
+   <path fill="#b9c9ff" d="M234 46h3v1h-3zm0 4h3v1h-3zm9-5h2v1h-2zm0 6h2v1h-2zm5-11h3v1h-3zm1 6h2v1h-2zm9-9h2v1h-2zm4 0h2v1h-2zm1 4h3v1h-3zm-4 4h1v1h-1zm5 4h2v1h-2zm7-5h3v1h-3zm6 6h3v1h-3z"/>
+   <path fill="#ffc48b" d="M236 54h2v1h-2zm12-3h2v1h-2zm0-8h2v1h-2zm11-3h1v1h-1zm4 13h3v1h-3zm8-5h3v1h-3zm8 6h2v1h-2z"/>
+   <path fill="#90fed2" d="M261 24h1v2h-1zM253 42h4v1h-4z"/>
+   <path fill="#191a48" d="M230 61V54h5v2h9v-1h4v3h6v-2h10v-1h4v-2h4v3h9v4h-7v1Z"/>
+  </g>
+  <use xlink:href="#n-roof" x="286" y="62"/><use xlink:href="#n-roof" x="297" y="63"/><use xlink:href="#n-roof" x="316" y="62"/><use xlink:href="#n-roof" x="364" y="60"/>
+  <g fill="#121435">
+   <path d="M338 62v-6h1v-6h1v-7h1v-6h1v-3h2v-2h2v-2h3v2h2v2h2v3h1v6h1v7h1v6h1v6z"/>
+   <path d="M334 45h27v2h-27zM334 42h27v1h-27zM335 43h1v2h-1zM359 43h1v2h-1zM338 43h1v2h-1zM356 43h1v2h-1z"/>
+   <g transform="translate(347 36) rotate(-35)">
+    <use xlink:href="#n-sail"/><use xlink:href="#n-sail" transform="rotate(90)"/><use xlink:href="#n-sail" transform="rotate(180)"/><use xlink:href="#n-sail" transform="rotate(270)"/>
+   </g>
+   <path fill="#ffdb9c" d="M346 39h2v2h-2zM346 49h2v3h-2zM346 56h3v5h-3z"/>
+   <path d="M241 63v-3h32v-2h17v1h6v2h12v1h20v-3h6v-1h13v2h9v-3h12v-1h8v-2h8v-2h16v12H241z"/>
+   <use xlink:href="#n-tree" transform="translate(380 58) scale(.8)"/><use xlink:href="#n-tree" transform="translate(389 58) scale(1.3)"/><use xlink:href="#n-tree" transform="translate(398 56) scale(1.65)"/>
+  </g>
+  <path fill="#b39cf3" d="M240 65h33v1h-33zM286 64h36v1h-36zM325 66h27v1h-27zM369 65h29v1h-29zM266 70h11v1h-11zM320 72h20v1h-20zM357 69h28v1h-28zM276 74h13v1h-13zM226 67h15v1h-15zM312 77h14v1h-14zM245 78h34v1h-34z"/>
+  <path fill="#a1ffdc" d="M299 65h11v1h-11zM295 67h17v1h-17zM305 69h9v1h-9zM299 71h8v1h-8zM306 73h5v1h-5zM293 74h11v1h-11zM298 77h10v1h-10zM305 80h4v1h-4z"/>
+  <path fill="#ffc496" d="M344 65h6v1h-6zM348 67h3v1h-3zM344 69h4v1h-4zM346 72h4v1h-4zM319 65h3v1h-3zM289 66h3v1h-3z"/>
+  <g fill="#0b102b">
+   <use xlink:href="#n-tree" transform="translate(187 68) scale(1.9)"/><use xlink:href="#n-tree" transform="translate(195 68) scale(1.15)"/><use xlink:href="#n-tree" transform="translate(205 70) scale(1.65)"/><use xlink:href="#n-tree" transform="translate(213 70) scale(1.15)"/><use xlink:href="#n-tree" transform="translate(221 70) scale(1.3)"/><use xlink:href="#n-tree" transform="translate(228 70) scale(.89)"/><use xlink:href="#n-tree" transform="translate(236 70) scale(.74)"/><use xlink:href="#n-tree" transform="translate(244 70) scale(.54)"/>
+   <path d="M0 50h192v7h9v4h12v2h10v1h11v2h15v2h13v1h-12v1h-24v3h-19v1h19v2h10v2h10v2h23v2h15v2H0zM318 84v-2h16v-2h7v-2h11v-2h4v-2h11v-3h8v-2h10v-4h15v19z"/>
+  </g>
+  <path fill="url(#n-shade)" d="M0 0h400v84H0z"/>
+ </g>
+ <g font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace">
+  <path d="m60 67 13 12-13 12M82 91h16" fill="none" stroke="#76ffc1" stroke-width="6"/>
+  <text x="116" y="90" font-size="26" fill="#93ffd5" letter-spacing="2">darkwriterr</text>
+  <text x="54" y="166" fill="#f3f5ff" font-size="59" font-weight="700" letter-spacing="-2">Mark Ulanovskyi</text>
+ </g>
+</svg>

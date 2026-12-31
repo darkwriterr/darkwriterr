@@ -1,8 +1,8 @@
 ![Mark Ulanovskyi · darkwriterr · A moonlit skyline from Kharkiv to Enschede](./assets/midnight.svg)
 
-I’m a second-year **Technical Computer Science** student at the [University of Twente](https://www.utwente.nl/en/education/bachelor/programmes/technical-computer-science/). Originally from Kharkiv, Ukraine, I now live in Enschede, the Netherlands.
+I'm a second-year **Technical Computer Science** student at the [University of Twente](https://www.utwente.nl/en/education/bachelor/programmes/technical-computer-science/). Originally from Kharkiv, Ukraine, I now live in Enschede, the Netherlands.
 
-I build backends in `Python` and `TypeScript`. `C++` is my strongest language, and currently studying machine learning.
+I build backends in `Python` and `TypeScript`. `C++` is my strongest language, and I'm currently studying machine learning.
 
 ### Commercial experience
 
